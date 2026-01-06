@@ -37,11 +37,6 @@ This project presents an interactive dashboard that analyzes Amazon product and 
 
 ---
 
-## 📷 Dashboard Preview
-![Dashboard Preview](images/dashboard_preview.png)
-
----
-
 ## 💡 Business Recommendations
 - Avoid excessive discounting where it does not improve customer ratings
 - Focus on high-performing product categories
